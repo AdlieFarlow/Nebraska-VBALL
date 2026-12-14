@@ -1,0 +1,690 @@
+/* Nebraska Volleyball Website Styles */
+
+:root {
+
+    --scarlet: #d00024;
+
+    --dark-red: #a8001c;
+
+    --ink: #202020;
+
+    --soft-gray: #f4f4f4;
+
+    --white: #ffffff;
+
+}
+
+* {
+
+    box-sizing: border-box;
+
+}
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+body {
+
+    margin: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: var(--ink);
+
+    background: var(--white);
+
+    line-height: 1.6;
+
+}
+
+/* HEADER AND NAVIGATION */
+
+.site-header {
+
+    background: var(--scarlet);
+
+    color: var(--white);
+
+    padding: 18px 6%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+}
+
+.logo {
+
+    color: var(--white);
+
+    font-weight: 900;
+
+    font-size: 1.25rem;
+
+    letter-spacing: 1px;
+
+    text-decoration: none;
+
+}
+
+.logo span {
+
+    display: block;
+
+    font-size: 0.75rem;
+
+    letter-spacing: 3px;
+
+}
+
+nav {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+}
+
+nav a {
+
+    color: var(--white);
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    padding: 9px 13px;
+
+    border-radius: 5px;
+
+}
+
+nav a:hover,
+
+nav a.active {
+
+    background: var(--white);
+
+    color: var(--scarlet);
+
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+a:focus-visible,
+
+button:focus-visible,
+
+select:focus-visible,
+
+input:focus-visible {
+
+    outline: 3px solid #ffbf47;
+
+    outline-offset: 3px;
+
+}
+
+/* HOMEPAGE HERO */
+
+.hero {
+
+    min-height: 430px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 65px 8%;
+
+    color: var(--white);
+
+    background:
+
+        linear-gradient(
+
+            90deg,
+
+            rgba(0,0,0,.82),
+
+            rgba(0,0,0,.35)
+
+        ),
+
+        url("https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fhuskers.com%2Fsports%2Fvolleyball%2Froster&ved=0CBcQjRxqFwoTCMiGxLq50ZgDFQAAAAAdAAAAABA4&opi=89978449")
+
+        center/cover;
+
+}
+
+.hero-content {
+
+    max-width: 650px;
+
+}
+
+.hero h1 {
+
+    font-size: clamp(2.5rem, 6vw, 4.6rem);
+
+    line-height: 1.05;
+
+    margin: 10px 0 18px;
+
+}
+
+.hero h1 span {
+
+    color: #ffccd4;
+
+}
+
+.hero p {
+
+    font-size: 1.1rem;
+
+}
+
+.eyebrow {
+
+    font-size: 0.8rem;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+}
+
+.red-text {
+
+    color: var(--scarlet);
+
+}
+
+/* BUTTONS */
+
+.button {
+
+    display: inline-block;
+
+    background: var(--scarlet);
+
+    color: var(--white);
+
+    border: 0;
+
+    border-radius: 5px;
+
+    padding: 12px 20px;
+
+    margin-top: 12px;
+
+    font-size: 1rem;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+}
+
+.button:hover {
+
+    background: var(--dark-red);
+
+    transform: translateY(-1px);
+
+}
+
+.hero .button {
+
+    background: var(--white);
+
+    color: var(--scarlet);
+
+}
+
+.hero .button:hover {
+
+    background: #f0f0f0;
+
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+
+    max-width: 1120px;
+
+    margin: 0 auto;
+
+    padding: 55px 6%;
+
+}
+
+h1, h2, h3 {
+
+    line-height: 1.2;
+
+}
+
+h1 {
+
+    font-size: clamp(2.1rem, 5vw, 3.2rem);
+
+    margin: 8px 0 18px;
+
+}
+
+h2 {
+
+    font-size: 1.8rem;
+
+    margin-top: 0;
+
+}
+
+.lead {
+
+    max-width: 780px;
+
+    font-size: 1.12rem;
+
+    color: #444;
+
+    margin-bottom: 30px;
+
+}
+
+/* IMAGE AND TEXT LAYOUTS */
+
+.intro-grid,
+
+.two-column {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 38px;
+
+    align-items: center;
+
+}
+
+.feature-image,
+
+.wide-image {
+
+    width: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+}
+
+.feature-image {
+
+    min-height: 280px;
+
+    max-height: 390px;
+
+}
+
+.wide-image {
+
+    max-height: 420px;
+
+    margin: 25px 0 35px;
+
+}
+
+/* RED FEATURE SECTION */
+
+.red-band {
+
+    background: var(--scarlet);
+
+    color: var(--white);
+
+    padding: 50px 6%;
+
+    text-align: center;
+
+}
+
+.feature-cards {
+
+    max-width: 1100px;
+
+    margin: 25px auto 0;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 16px;
+
+}
+
+.feature-cards article {
+
+    background: rgba(255,255,255,.13);
+
+    border: 1px solid rgba(255,255,255,.35);
+
+    border-radius: 8px;
+
+    padding: 18px;
+
+}
+
+.feature-cards h3 {
+
+    margin-top: 0;
+
+}
+
+/* INTERACTIVE FEATURES */
+
+.interactive-panel,
+
+.history-highlight,
+
+.quote-card {
+
+    background: var(--soft-gray);
+
+    border-left: 5px solid var(--scarlet);
+
+    border-radius: 8px;
+
+    padding: 25px;
+
+    margin: 35px 0;
+
+}
+
+.interactive-panel label[for="position-select"] {
+
+    display: block;
+
+    font-weight: bold;
+
+    margin-bottom: 8px;
+
+}
+
+select {
+
+    width: 100%;
+
+    max-width: 420px;
+
+    padding: 12px;
+
+    border: 1px solid #777;
+
+    border-radius: 5px;
+
+    background: var(--white);
+
+    font-size: 1rem;
+
+}
+
+.result {
+
+    font-weight: bold;
+
+    margin-top: 18px;
+
+    min-height: 28px;
+
+}
+
+/* HISTORY */
+
+.year-list {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    list-style: none;
+
+    padding: 0;
+
+}
+
+.year-list li {
+
+    background: var(--scarlet);
+
+    color: var(--white);
+
+    font-weight: bold;
+
+    padding: 12px 20px;
+
+    border-radius: 5px;
+
+}
+
+.quote {
+
+    color: var(--scarlet);
+
+    font-size: 1.5rem;
+
+    font-weight: bold;
+
+}
+
+/* GALLERY */
+
+.gallery-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 18px;
+
+    margin: 30px 0 45px;
+
+}
+
+.gallery-grid figure {
+
+    margin: 0;
+
+    background: var(--soft-gray);
+
+    border-radius: 8px;
+
+    overflow: hidden;
+
+}
+
+.gallery-grid img {
+
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+.gallery-grid figcaption {
+
+    padding: 12px;
+
+    font-weight: bold;
+
+}
+
+/* QUIZ */
+
+fieldset {
+
+    border: 1px solid #ccc;
+
+    border-radius: 7px;
+
+    margin: 18px 0;
+
+    padding: 16px;
+
+}
+
+legend {
+
+    font-weight: bold;
+
+    padding: 0 5px;
+
+}
+
+fieldset label {
+
+    display: block;
+
+    margin: 9px 0;
+
+    cursor: pointer;
+
+}
+
+fieldset input {
+
+    margin-right: 8px;
+
+    accent-color: var(--scarlet);
+
+}
+
+/* FOOTER */
+
+footer {
+
+    background: #202020;
+
+    color: var(--white);
+
+    text-align: center;
+
+    padding: 22px;
+
+    margin-top: 30px;
+
+}
+
+footer p {
+
+    margin: 0;
+
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    .site-header {
+
+        justify-content: center;
+
+        text-align: center;
+
+    }
+
+    nav {
+
+        justify-content: center;
+
+    }
+
+    nav a {
+
+        padding: 8px 10px;
+
+    }
+
+    .hero {
+
+        min-height: 380px;
+
+        padding: 45px 7%;
+
+    }
+
+    .intro-grid,
+
+    .two-column {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .feature-cards {
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+    .gallery-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .gallery-grid img {
+
+        height: 250px;
+
+    }
+
+    .section {
+
+        padding: 40px 6%;
+
+    }
+
+}
+
+@media (max-width: 420px) {
+
+    .feature-cards {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    nav a {
+
+        font-size: 0.9rem;
+
+    }
+
+}
+
